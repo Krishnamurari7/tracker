@@ -1,0 +1,1902 @@
+{
+  "columns": [
+    {
+      "table_name": "profiles",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "email",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "phone",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "avatar_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "city",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "state",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "education_level",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "language",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "plan",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "plan_expiry",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "streak_count",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "streak_last_date",
+      "data_type": "date",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 13
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "total_study_minutes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 14
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "daily_goal_hours",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 15
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "preferred_study_time",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 16
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "role",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 17
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "theme",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 18
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "notifications_enabled",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 19
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "reminder_time",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 20
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 21
+    },
+    {
+      "table_name": "profiles",
+      "column_name": "updated_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 22
+    },
+    {
+      "table_name": "exams",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "exams",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "exams",
+      "column_name": "name_hindi",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "exams",
+      "column_name": "category",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "exams",
+      "column_name": "conducting_body",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "exams",
+      "column_name": "exam_date",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "exams",
+      "column_name": "date_status",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "exams",
+      "column_name": "mode",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "exams",
+      "column_name": "total_marks",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "exams",
+      "column_name": "duration_minutes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "exams",
+      "column_name": "negative_marking",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "exams",
+      "column_name": "negative_mark_value",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "exams",
+      "column_name": "official_website",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 13
+    },
+    {
+      "table_name": "exams",
+      "column_name": "registration_start",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 14
+    },
+    {
+      "table_name": "exams",
+      "column_name": "registration_end",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 15
+    },
+    {
+      "table_name": "exams",
+      "column_name": "admit_card_date",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 16
+    },
+    {
+      "table_name": "exams",
+      "column_name": "result_date",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 17
+    },
+    {
+      "table_name": "exams",
+      "column_name": "icon_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 18
+    },
+    {
+      "table_name": "exams",
+      "column_name": "color",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 19
+    },
+    {
+      "table_name": "exams",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 20
+    },
+    {
+      "table_name": "exams",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 21
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "target_score",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "priority",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "added_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "total_chapters",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "color",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "subject_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "weightage",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "difficulty",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "recommended_hours",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "topics",
+      "data_type": "ARRAY",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "chapter_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "status",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "notes",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "completed_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "updated_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "title",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "subject",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "chapter",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "topic",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "date",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "duration_minutes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "priority",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "completed",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "completed_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 13
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "is_recurring",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 14
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "recurrence_pattern",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 15
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "notes",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 16
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 17
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "date",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "column_default": "CURRENT_DATE",
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "subject",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "chapter",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "topic",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "duration_minutes",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "quality_rating",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "notes",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "log_type",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "start_time",
+      "data_type": "time without time zone",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "end_time",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "planned_minutes",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "actual_minutes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "pause_count",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "subject",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "chapter",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "focus_score",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "sound",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "session_type",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "completed",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 13
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 14
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "chapter_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "subject",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "chapter_name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "scheduled_date",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "revision_number",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "completed",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "completed_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "text_en",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "text_hi",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "author",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "category",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "exam_tag",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "likes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "quotes",
+      "column_name": "is_active",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "user_saved_quotes",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "user_saved_quotes",
+      "column_name": "quote_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "user_saved_quotes",
+      "column_name": "saved_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "photo_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "bio",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "exam_cleared",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "rank",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "specialization",
+      "data_type": "ARRAY",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "verified",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "rating",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "total_ratings",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "followers_count",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "total_earnings",
+      "data_type": "numeric",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 13
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 14
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "mentor_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "content_type",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "title",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "body",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "image_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "exam_tag",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "likes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "saves",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "published",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "mentor_followers",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "mentor_followers",
+      "column_name": "mentor_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "mentor_followers",
+      "column_name": "followed_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "week_start",
+      "data_type": "date",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "study_minutes",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "tasks_completed",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "streak_days",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "focus_sessions",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "score",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "plan",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "amount",
+      "data_type": "numeric",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "currency",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "start_date",
+      "data_type": "time without time zone",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "end_date",
+      "data_type": "time without time zone",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "status",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "payment_id",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 9
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "platform",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 10
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "auto_renew",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 11
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 12
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "feedback_type",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "message",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "screenshot_url",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "status",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "admin_response",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "exam_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "year",
+      "data_type": "integer",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "shift",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "subject",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "pdf_url",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "uploaded_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "used_date",
+      "data_type": "date",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "is_used",
+      "data_type": "boolean",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "source",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "created_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "id",
+      "data_type": "uuid",
+      "is_nullable": "NO",
+      "column_default": "gen_random_uuid()",
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "name",
+      "data_type": "text",
+      "is_nullable": "NO",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "description",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 3
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "icon",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 4
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "category",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 5
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "requirement_type",
+      "data_type": "text",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 6
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "requirement_value",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 7
+    },
+    {
+      "table_name": "achievements",
+      "column_name": "sort_order",
+      "data_type": "integer",
+      "is_nullable": "YES",
+      "column_default": "set",
+      "ordinal_position": 8
+    },
+    {
+      "table_name": "user_achievements",
+      "column_name": "user_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 1
+    },
+    {
+      "table_name": "user_achievements",
+      "column_name": "achievement_id",
+      "data_type": "uuid",
+      "is_nullable": "YES",
+      "column_default": null,
+      "ordinal_position": 2
+    },
+    {
+      "table_name": "user_achievements",
+      "column_name": "earned_at",
+      "data_type": "time without time zone",
+      "is_nullable": "YES",
+      "column_default": "now()",
+      "ordinal_position": 3
+    }
+  ],
+  "fks": [
+    {
+      "table_name": "user_exams",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "user_exams",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "subjects",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "chapters",
+      "column_name": "subject_id",
+      "foreign_table_name": "subjects",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "chapter_id",
+      "foreign_table_name": "chapters",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "syllabus_progress",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "tasks",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "study_logs",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "focus_sessions",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "chapter_id",
+      "foreign_table_name": "chapters",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "revision_schedule",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "user_saved_quotes",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "user_saved_quotes",
+      "column_name": "quote_id",
+      "foreign_table_name": "quotes",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "mentors",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "mentor_content",
+      "column_name": "mentor_id",
+      "foreign_table_name": "mentors",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "mentor_followers",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "mentor_followers",
+      "column_name": "mentor_id",
+      "foreign_table_name": "mentors",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "leaderboard_entries",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "subscriptions",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "feedback",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "pyq_papers",
+      "column_name": "exam_id",
+      "foreign_table_name": "exams",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "streak_freezes",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "user_achievements",
+      "column_name": "user_id",
+      "foreign_table_name": "profiles",
+      "foreign_column_name": "id"
+    },
+    {
+      "table_name": "user_achievements",
+      "column_name": "achievement_id",
+      "foreign_table_name": "achievements",
+      "foreign_column_name": "id"
+    }
+  ]
+}
